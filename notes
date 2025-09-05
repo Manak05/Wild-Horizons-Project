@@ -1,0 +1,23 @@
+the http module:
+      -allows data to be tranferred over the http protocol
+      -create servers
+      -handle requests from clients
+      -provide responses to those requests
+
+      
+the response object:
+     -has methods which allow us to =>
+          #specify content-type
+          #set status codes(200,400etc)
+          #provide content(html,JSON,images)         
+      -end method means end of the data
+
+the request object:
+      -gives us access to the incoming requests
+          #the url client used
+          #the data sent by the client 
+          #the methods(GET,POST,DELETE) used by the client
+          #the headers sent by the client
+
+
+to send the data to/fro between server and client ,the data shld be in string which is done by JSON.stringify(data)
